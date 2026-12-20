@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pembelajaran Teknik Komputer dan Jaringan">
+  <title>TKJ Learning | Belajar Jaringan Komputer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+      <a class="logo" href="#" onclick="showPage('home'); return false;">
+        TKJ<span>Learning</span>
+      </a>
+
+      <nav class="navigation">
+        <button onclick="showPage('home')">Beranda</button>
+        <button onclick="showPage('materi1')">Perangkat Jaringan</button>
+        <button onclick="showPage('materi2')">OSI Layer</button>
+        <button onclick="showPage('materi3')">IP Address</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">MEDIA PEMBELAJARAN TKJ</p>
+          <h1>Belajar Jaringan Komputer dengan Mudah</h1>
+          <p>
+            Pelajari dasar-dasar Teknik Komputer dan Jaringan
+            melalui materi yang ringkas, jelas, dan mudah dipahami.
+          </p>
+          <button class="primary-button" onclick="showPage('materi1')">
+            Mulai Belajar
+          </button>
+        </div>
+        <div class="hero-icon">🌐</div>
+      </div>
+
+      <section class="section">
+        <h2>Materi Pembelajaran</h2>
+        <p class="section-description">
+          Pilih materi yang ingin kamu pelajari.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">🖧</div>
+            <h3>Perangkat Jaringan</h3>
+            <p>Mengenal perangkat yang digunakan dalam jaringan komputer.</p>
+            <button onclick="showPage('materi1')">Pelajari</button>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📡</div>
+            <h3>OSI Layer</h3>
+            <p>Memahami tujuh lapisan dalam model komunikasi jaringan.</p>
+            <button onclick="showPage('materi2')">Pelajari</button>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">💻</div>
+            <h3>IP Address</h3>
+            <p>Mempelajari alamat IP dan dasar pembagian jaringan.</p>
+            <button onclick="showPage('materi3')">Pelajari</button>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section id="materi1" class="page">
+      <button class="back-button" onclick="showPage('home')">
+        ← Kembali ke Beranda
+      </button>
+      <div class="material-heading">
+        <p class="eyebrow">MATERI 01</p>
+        <h1>Perangkat Jaringan Komputer</h1>
+        <p>Mengenal perangkat yang membantu komputer saling terhubung.</p>
+      </div>
+      <div id="content1" class="material-content"></div>
+    </section>
+
+    <section id="materi2" class="page">
+      <button class="back-button" onclick="showPage('home')">
+        ← Kembali ke Beranda
+      </button>
+      <div class="material-heading">
+        <p class="eyebrow">MATERI 02</p>
+        <h1>OSI Layer</h1>
+        <p>Mengenal tujuh lapisan model komunikasi jaringan.</p>
+      </div>
+      <div id="content2" class="material-content"></div>
+    </section>
+
+    <section id="materi3" class="page">
+      <button class="back-button" onclick="showPage('home')">
+        ← Kembali ke Beranda
+      </button>
+      <div class="material-heading">
+        <p class="eyebrow">MATERI 03</p>
+        <h1>IP Address</h1>
+        <p>Memahami alamat IP dan dasar subnetting.</p>
+      </div>
+      <div id="content3" class="material-content"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>TKJ Learning © 2026</p>
+    <p>Media Pembelajaran Teknik Komputer dan Jaringan</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>

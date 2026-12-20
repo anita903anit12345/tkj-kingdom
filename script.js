@@ -2,8 +2,8 @@
 // 1. PENGATURAN SUPABASE
 // ===================================
 
-const SUPABASE_URL = "MASUKKAN_PROJECT_URL_KAMU";
-const SUPABASE_ANON_KEY = "MASUKKAN_PUBLISHABLE_ATAU_ANON_KEY_KAMU";
+const SUPABASE_URL = "https://phdksjjgvifjhfvwrrrh.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_Yhh11Sqhk8QdUX2467iuHg_0-w2OKfK";
 
 let supabaseClient = null;
 
